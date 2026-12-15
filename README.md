@@ -1,58 +1,76 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Local Acct: 25+ years in IT, private IT work in southwest Virginia, ex-CISA fraud detection" width="100%">
+  <img src="assets/hero.svg" alt="Localacct21: IT hardware technician and systems administrator, Roanoke, Virginia, open to work" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/25%2B_YEARS-IN_IT-00f0ff?style=for-the-badge&labelColor=070a14" alt="25+ years in IT">
-  <img src="https://img.shields.io/badge/PRIVATE_IT-SW_VIRGINIA-ff2bd6?style=for-the-badge&labelColor=070a14" alt="Private IT work in southwest Virginia">
-  <img src="https://img.shields.io/badge/EX--CISA-FRAUD_DETECTION-39ff88?style=for-the-badge&labelColor=070a14" alt="Ex-CISA, fraud detection">
+  <img src="https://img.shields.io/badge/OPEN_TO_WORK-ROANOKE,_VA-34d399?style=for-the-badge&labelColor=0b1220" alt="Open to work in Roanoke, VA">
+  <img src="https://img.shields.io/badge/25%2B_YEARS-IN_IT-22d3ee?style=for-the-badge&labelColor=0b1220" alt="25+ years in IT">
+  <img src="https://img.shields.io/badge/HARDWARE-+_SYSADMIN-cbd5e1?style=for-the-badge&labelColor=0b1220" alt="Hardware and sysadmin">
 </p>
 
-Hi, I'm **Local Acct**. I've worked in IT for over 25 years, across Windows and Linux servers and networking, and I previously worked at CISA in fraud detection. These days I do private IT work in the southwest Virginia area, and most of what I build here comes out of looking after my own machines. I also used to run Minecraft servers, which is where the bot below came from.
+I'm **Localacct21**, an IT professional in the Roanoke, Virginia area, looking for a full-time role in **IT hardware support** or **systems administration**.
 
-<img src="assets/divider.svg" alt="" width="100%">
+I've worked in IT for over 25 years across Windows and Linux servers and networking, and I previously worked at CISA in fraud detection. I fix hardware down to the component, and I run my own lab of Linux boards, servers and containers. The projects below come out of that lab.
 
-## ⚡ Projects
+---
 
-<a href="https://github.com/Localacct21/board-console"><img src="assets/card-board-console.svg" alt="board-console: self-hosted web admin panel for Raspberry Pi, Rock 5B and other Linux boards over SSH" width="100%"></a>
+## 🛠️ What I bring
 
-Live metrics, browser terminals, services, Docker, logs, files, updates and power control. Built for a Raspberry Pi and a Radxa Rock 5B. **[View board-console →](https://github.com/Localacct21/board-console)**
+| Hardware | Systems |
+|---|---|
+| Diagnosis, teardown and component-level repair | Linux (Debian, Fedora/Bazzite rpm-ostree) and Windows |
+| Thermal repasting and cooling fixes | systemd services and units |
+| BIOS and firmware flashing | Docker, Podman Quadlets, VPS hosting |
+| Single-board computers (Raspberry Pi, Radxa Rock 5B) | SSH key auth, remote admin, Pi-hole DNS |
+| Overclock and stability testing with logged soak tests | Bash and Python automation |
+| Sensor, fan and VRM monitoring | Local AI hosting (Ollama, llama.cpp) |
 
-<a href="https://github.com/Localacct21/iron-anarchy-minecraft-bot"><img src="assets/card-bot.svg" alt="iron-anarchy-minecraft-bot: Mineflayer bot with pathfinding, PvP and Discord integration" width="100%"></a>
+---
 
-Includes a Discord integration and a web inventory view. **[View the bot →](https://github.com/Localacct21/iron-anarchy-minecraft-bot)** [![npm](https://img.shields.io/npm/v/%40localacct%2Firon-anarchy-minecraft-bot?label=npm&color=ff2bd6&labelColor=070a14)](https://www.npmjs.com/package/@localacct/iron-anarchy-minecraft-bot)
+## ⚡ Featured work
 
-<a href="https://github.com/Localacct21/Simple-Global-Minecraft-Scanner"><img src="assets/card-scanner.svg" alt="Simple-Global-Minecraft-Scanner: shell script that uses Masscan to find Minecraft servers on public IPv4" width="100%"></a>
+### [board-console](https://github.com/Localacct21/board-console)
+A self-hosted web admin panel I built to manage my Raspberry Pi and Rock 5B over SSH: live metrics, browser terminals, systemd services, Docker, journal logs, files, package updates and power control, with nothing installed on the boards.
+`Node.js` `SSH` `systemd` `Docker` `Linux`
 
-The rate, port and output file are configurable. **[View the scanner →](https://github.com/Localacct21/Simple-Global-Minecraft-Scanner)**
+### [bc250-setup](https://github.com/Localacct21/bc250-setup)
+Full bring-up of an AMD BC-250 (a PS5-derived mining blade) as a Linux gaming and local-AI box: CPU core and GPU compute-unit unlocks, an overclock proven with A/B and soak test logs, a VRM sensor driver on a read-only OS, systemd services, and a written rebuild-from-scratch guide.
+`Hardware` `Bazzite` `systemd` `DKMS` `Overclocking` `Ollama`
 
-## 🧰 Tools I use
+### [iron-anarchy-minecraft-bot](https://github.com/Localacct21/iron-anarchy-minecraft-bot)
+A Node.js game-server bot I run as a Docker service, with Discord integration, a test suite, CI, and deploy workflows for Docker and a VPS. It came out of running my own game servers.
+`Node.js` `Docker` `CI/CD` `VPS`
 
-<p align="center">
-  <img src="assets/skills.svg" alt="Windows, Linux, Bash, Docker, Node.js, JavaScript, Raspberry Pi, discord.js" width="90%">
+---
+
+## 🧰 Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Linux-0b1220?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+  <img src="https://img.shields.io/badge/Windows-0b1220?style=flat-square&logo=windows&logoColor=white" alt="Windows">
+  <img src="https://img.shields.io/badge/Bash-0b1220?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/Python-0b1220?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Docker-0b1220?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Podman-0b1220?style=flat-square&logo=podman&logoColor=white" alt="Podman">
+  <img src="https://img.shields.io/badge/Raspberry_Pi-0b1220?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
+  <img src="https://img.shields.io/badge/Pi--hole-0b1220?style=flat-square&logo=pihole&logoColor=white" alt="Pi-hole">
+  <img src="https://img.shields.io/badge/Fedora-0b1220?style=flat-square&logo=fedora&logoColor=white" alt="Fedora">
+  <img src="https://img.shields.io/badge/Debian-0b1220?style=flat-square&logo=debian&logoColor=white" alt="Debian">
+  <img src="https://img.shields.io/badge/Node.js-0b1220?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Ollama-0b1220?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
+  <img src="https://img.shields.io/badge/Git-0b1220?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-## 📡 Also on my radar
+---
 
-<details>
-<summary><b>Forks I keep around, mostly software-defined radio</b></summary>
+## 🎯 What I'm looking for
 
-- [HackRF-Treasure-Chest-Repo](https://github.com/Localacct21/HackRF-Treasure-Chest-Repo): HackRF software and captures
-- [antsdr-fw](https://github.com/Localacct21/antsdr-fw): ANTSDR firmware
-- [LimeSDR-USB](https://github.com/Localacct21/LimeSDR-USB): the USB 3.0 LimeSDR board
-- [firmware-open](https://github.com/Localacct21/firmware-open): System76 open firmware
-- [AnarchyExploitFixes](https://github.com/Localacct21/AnarchyExploitFixes): exploit fixes for anarchy Minecraft servers
+- IT hardware or desktop support technician
+- Systems administrator (Linux or Windows)
+- Help desk, field service or data center technician
 
-</details>
+Based in the **Roanoke, Virginia** area.
 
-## 💬 Get in touch
+## 📫 Contact
 
-Open an issue on any of the repos above.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Localacct21/Localacct21/output/snake.svg" alt="Snake eating my GitHub contribution graph" width="100%">
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Localacct21&color=00f0ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views">
-</p>
+Email: **wombat7669 [at] gmail [dot] com**
